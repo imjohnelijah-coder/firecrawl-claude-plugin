@@ -1,0 +1,194 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1796958530.1483226,
+    "seen": 1796958592.0917041,
+    "ast_hash": "fb9b6938b21614eb6c8eff8c234a49d9",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1796958530.1488204,
+    "seen": 1796958592.091711,
+    "ast_hash": "f8e2ad09ce39354f2b7148a0a8c0f547",
+    "semantic_hash": ""
+  },
+  ".mcp.json": {
+    "mtime": 1796958530.1488204,
+    "seen": 1796958592.0917134,
+    "ast_hash": "89c5c9cede0170249118fd0d7ac93a85",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958530.1488204,
+    "seen": 1796958592.0917153,
+    "ast_hash": "a24299636997319ceec42196c84c7e92",
+    "semantic_hash": ""
+  },
+  "commands/agent.md": {
+    "mtime": 1796958530.1488204,
+    "seen": 1796958592.0917168,
+    "ast_hash": "6c754922a0ef0cd19979e44b87d68a2c",
+    "semantic_hash": ""
+  },
+  "commands/crawl.md": {
+    "mtime": 1796958530.1489117,
+    "seen": 1796958592.091718,
+    "ast_hash": "9b53a5c4c0f1941dfbded080f1ff7c14",
+    "semantic_hash": ""
+  },
+  "commands/map.md": {
+    "mtime": 1796958530.1489117,
+    "seen": 1796958592.091719,
+    "ast_hash": "e782923cd1050723455c5544c0f39698",
+    "semantic_hash": ""
+  },
+  "commands/scrape.md": {
+    "mtime": 1796958530.1489117,
+    "seen": 1796958592.0917199,
+    "ast_hash": "51c80c4c2e08a462d80d1da8227b407a",
+    "semantic_hash": ""
+  },
+  "commands/search.md": {
+    "mtime": 1796958530.1489117,
+    "seen": 1796958592.091721,
+    "ast_hash": "85b736b426ffe93630cffcd8385b8810",
+    "semantic_hash": ""
+  },
+  "commands/setup.md": {
+    "mtime": 1796958530.1489117,
+    "seen": 1796958592.0917222,
+    "ast_hash": "d2c135bfefddf33754b75cd59b559c47",
+    "semantic_hash": ""
+  },
+  "skills/brand-identity/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917232,
+    "ast_hash": "1b118a3791d67186405cc6c2ac31a6b3",
+    "semantic_hash": ""
+  },
+  "skills/business-contact-research/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917244,
+    "ast_hash": "879428c21ab22b5364ff2b0e6c900b20",
+    "semantic_hash": ""
+  },
+  "skills/coupon-codes/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.091725,
+    "ast_hash": "73dcd3f7d31af59036d88d7c3d4052b5",
+    "semantic_hash": ""
+  },
+  "skills/design/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917258,
+    "ast_hash": "ec61c1a0feecd643818220ad50268649",
+    "semantic_hash": ""
+  },
+  "skills/enrich-lead/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917265,
+    "ast_hash": "1cf12816f022310d2393a511be776a9c",
+    "semantic_hash": ""
+  },
+  "skills/fantasy-sports/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917273,
+    "ast_hash": "511577f01b45de50f2b0c1e3f5ce7531",
+    "semantic_hash": ""
+  },
+  "skills/find-leads/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917284,
+    "ast_hash": "0c308ce43f06317fae9ec024b1408c85",
+    "semantic_hash": ""
+  },
+  "skills/firecrawl-deep-research/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917294,
+    "ast_hash": "5920a0b808cef54b9caa5d90f4af472e",
+    "semantic_hash": ""
+  },
+  "skills/firecrawl/SKILL.md": {
+    "mtime": 1796958530.1489956,
+    "seen": 1796958592.0917304,
+    "ast_hash": "93273d270bba938081877a26b76ab120",
+    "semantic_hash": ""
+  },
+  "skills/firecrawl/references/data-providers.md": {
+    "mtime": 1796958530.1494238,
+    "seen": 1796958592.0917315,
+    "ast_hash": "d5138b0339d3acb624d019f0eaa74ad8",
+    "semantic_hash": ""
+  },
+  "skills/firecrawl/references/feedback.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917325,
+    "ast_hash": "84bc9caaefac7e539825e3cbb8f0b246",
+    "semantic_hash": ""
+  },
+  "skills/flights-and-hotels/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917335,
+    "ast_hash": "8ea432a78470cf86da16ffd757fdabee",
+    "semantic_hash": ""
+  },
+  "skills/job-postings/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917351,
+    "ast_hash": "907f93b3c8b653667de6530c94373054",
+    "semantic_hash": ""
+  },
+  "skills/local-businesses/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.091736,
+    "ast_hash": "6fa72601925639c2d0904f8403438d05",
+    "semantic_hash": ""
+  },
+  "skills/markets-and-filings/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917368,
+    "ast_hash": "70304205dea00751c89f10c18c3f91df",
+    "semantic_hash": ""
+  },
+  "skills/news-coverage/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917375,
+    "ast_hash": "c96b0b610f1d6537366e10b944a338bc",
+    "semantic_hash": ""
+  },
+  "skills/prices-and-plans/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917387,
+    "ast_hash": "b19f30e5d7597014813eca822d2fbcd1",
+    "semantic_hash": ""
+  },
+  "skills/property-listings/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917394,
+    "ast_hash": "abfc7179ae794ee2a685b45df5627cdc",
+    "semantic_hash": ""
+  },
+  "skills/read-docs/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917401,
+    "ast_hash": "2737f82a9178842483d5ca884594b29a",
+    "semantic_hash": ""
+  },
+  "skills/seo-audit/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917408,
+    "ast_hash": "271cb6eea6ee99ea4fd6188a8e913aa0",
+    "semantic_hash": ""
+  },
+  "skills/video-transcripts/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917418,
+    "ast_hash": "e1af58018325e3ad739ea28c5d8cb774",
+    "semantic_hash": ""
+  },
+  "skills/read-literature/SKILL.md": {
+    "mtime": 1796958530.1494484,
+    "seen": 1796958592.0917428,
+    "ast_hash": "5a762c3a14c91c98be46f8271c56bdb0",
+    "semantic_hash": ""
+  }
+}
